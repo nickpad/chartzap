@@ -47,11 +47,11 @@
   "dependencies": {
     "@chartzap/core": "workspace:*",
     "@codemirror/autocomplete": "^6.20.0",
-    "@codemirror/commands": "^6.10.1",
+    "@codemirror/commands": "^6.11.2",
     "@codemirror/language": "^6.11.3",
-    "@codemirror/lint": "^6.9.2",
+    "@codemirror/lint": "^6.9.8",
     "@codemirror/state": "^6.5.2",
-    "@codemirror/view": "^6.39.4",
+    "@codemirror/view": "^6.44.2",
     "@lezer/highlight": "^1.2.3"
   },
   "peerDependencies": {
